@@ -1,0 +1,145 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "TinyCodePad",
+  "version": "0.1.0",
+  "identifier": "com.michael.tinycodepad",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "TinyCodePad",
+        "width": 1100,
+        "height": 750,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "fileAssociations": [
+      {
+        "ext": ["txt", "text"],
+        "name": "Plain Text",
+        "role": "Editor"
+      },
+      {
+        "ext": ["md", "markdown"],
+        "name": "Markdown",
+        "role": "Editor"
+      },
+      {
+        "ext": ["json"],
+        "name": "JSON",
+        "role": "Editor"
+      },
+      {
+        "ext": ["js", "mjs", "cjs"],
+        "name": "JavaScript",
+        "role": "Editor"
+      },
+      {
+        "ext": ["ts", "mts", "cts"],
+        "name": "TypeScript",
+        "role": "Editor"
+      },
+      {
+        "ext": ["tsx", "jsx"],
+        "name": "React",
+        "role": "Editor"
+      },
+      {
+        "ext": ["py"],
+        "name": "Python",
+        "role": "Editor"
+      },
+      {
+        "ext": ["rb"],
+        "name": "Ruby",
+        "role": "Editor"
+      },
+      {
+        "ext": ["go"],
+        "name": "Go",
+        "role": "Editor"
+      },
+      {
+        "ext": ["rs"],
+        "name": "Rust",
+        "role": "Editor"
+      },
+      {
+        "ext": ["java"],
+        "name": "Java",
+        "role": "Editor"
+      },
+      {
+        "ext": ["c", "h"],
+        "name": "C",
+        "role": "Editor"
+      },
+      {
+        "ext": ["cpp", "hpp", "cc", "cxx"],
+        "name": "C++",
+        "role": "Editor"
+      },
+      {
+        "ext": ["swift"],
+        "name": "Swift",
+        "role": "Editor"
+      },
+      {
+        "ext": ["yaml", "yml"],
+        "name": "YAML",
+        "role": "Editor"
+      },
+      {
+        "ext": ["toml"],
+        "name": "TOML",
+        "role": "Editor"
+      },
+      {
+        "ext": ["sh", "bash", "zsh", "fish"],
+        "name": "Shell Script",
+        "role": "Editor"
+      },
+      {
+        "ext": ["html", "htm"],
+        "name": "HTML",
+        "role": "Editor"
+      },
+      {
+        "ext": ["css", "scss", "sass", "less"],
+        "name": "CSS",
+        "role": "Editor"
+      },
+      {
+        "ext": ["xml"],
+        "name": "XML",
+        "role": "Editor"
+      },
+      {
+        "ext": ["sql"],
+        "name": "SQL",
+        "role": "Editor"
+      }
+    ]
+  }
+}
